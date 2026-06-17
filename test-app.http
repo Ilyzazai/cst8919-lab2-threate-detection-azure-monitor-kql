@@ -1,0 +1,68 @@
+### Health check
+GET https://YOUR_APP_NAME.azurewebsites.net/health
+
+### Open login route
+GET https://YOUR_APP_NAME.azurewebsites.net/login
+
+### Failed login attempt 1
+POST https://YOUR_APP_NAME.azurewebsites.net/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "wrong1"
+}
+
+### Failed login attempt 2
+POST https://YOUR_APP_NAME.azurewebsites.net/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "wrong2"
+}
+
+### Failed login attempt 3
+POST https://YOUR_APP_NAME.azurewebsites.net/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "wrong3"
+}
+
+### Failed login attempt 4
+POST https://YOUR_APP_NAME.azurewebsites.net/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "wrong4"
+}
+
+### Failed login attempt 5
+POST https://YOUR_APP_NAME.azurewebsites.net/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "wrong5"
+}
+
+### Failed login attempt 6 - should trigger alert when logs arrive
+POST https://YOUR_APP_NAME.azurewebsites.net/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "wrong6"
+}
+
+### Successful login
+POST https://YOUR_APP_NAME.azurewebsites.net/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "Password123!"
+}
