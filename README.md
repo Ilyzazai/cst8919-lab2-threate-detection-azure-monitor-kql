@@ -8,7 +8,7 @@
 
 ## Demo Video
 
-- YouTube Link: ADD YOUR VIDEO LINK HERE
+- https://youtu.be/iFhBHkqK7bk
 
 ## Lab Overview
 
